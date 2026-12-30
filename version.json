@@ -5,10 +5,10 @@
   "notesAr": "ملف التحكم بقى على GitHub: مفتاح الإيقاف عن بُعد يشتغل برابط ثابت",
   "notesEn": "Remote config moved to GitHub: the stop switch now works over a stable link",
   "maintenance": {
-    "enabled": false,
-    "titleAr": "التطبيق متوقف مؤقتاً",
-    "titleEn": "The app is temporarily stopped",
-    "messageAr": "نعتذر عن الإزعاج، سنعود قريباً إن شاء الله.",
-    "messageEn": "Sorry for the inconvenience — we will be back soon."
+    "enabled": true,
+    "titleAr": "تجربة مفتاح الإيقاف",
+    "titleEn": "Stop switch test",
+    "messageAr": "دي رسالة تجربة بس يا مقداد — المفتاح شغال. قول لميت يلغي الإيقاف عشان التطبيق يرجع يشتغل.",
+    "messageEn": "This is only a test, megdad — the switch works. Tell Mate to turn it off so the app comes back."
   }
 }
