@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "2.54.0",
+  "versionCode": 65,
+  "versionName": "2.55.0",
   "apkUrl": "https://muse.ai/s/swq-ljnyh-ja7axoyxntxc1xx/81MIYc0dxe46_KeV0NX9IoJn1rcl0JyOdfdUqVd6x9A",
-  "notesAr": "فحص مفتاح الإيقاف عند كل رجوع من الخلفية، ما بس عند الفتح الجديد",
-  "notesEn": "The stop switch is now checked on every return from the background, not only on cold start",
+  "notesAr": "مفتاح الإيقاف بقى فوري: التطبيق يقرا ملف التحكم طازج بدون نسخة محفوظة",
+  "notesEn": "The stop switch is now instant: the app reads the control file fresh, bypassing the cached copy",
   "maintenance": {
     "enabled": false,
     "titleAr": "التطبيق متوقف مؤقتاً",
