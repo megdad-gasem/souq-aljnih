@@ -1,0 +1,14 @@
+{
+  "versionCode": 63,
+  "versionName": "2.53.0",
+  "apkUrl": "https://muse.ai/s/swq-ljnyh-ja7axoyxntxc1xx/81MIYc0dxe46_KeV0NX9IoJn1rcl0JyOdfdUqVd6x9A",
+  "notesAr": "ملف التحكم بقى على GitHub: مفتاح الإيقاف عن بُعد يشتغل برابط ثابت",
+  "notesEn": "Remote config moved to GitHub: the stop switch now works over a stable link",
+  "maintenance": {
+    "enabled": false,
+    "titleAr": "التطبيق متوقف مؤقتاً",
+    "titleEn": "The app is temporarily stopped",
+    "messageAr": "نعتذر عن الإزعاج، سنعود قريباً إن شاء الله.",
+    "messageEn": "Sorry for the inconvenience — we will be back soon."
+  }
+}
